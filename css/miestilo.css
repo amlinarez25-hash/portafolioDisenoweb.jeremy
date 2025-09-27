@@ -1,0 +1,298 @@
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+#topbar {
+    background-color: rgb(90, 127, 35);
+
+}
+
+#topbar a {
+    color: rgb(253, 247, 239);
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: larger;
+}
+
+#homeuno {
+    background-color: #fdf9f3;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+#homeuno h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a7f23;
+    font-size: 200px;
+}
+
+.dino__uno {
+
+    background-image: url('../img/dino_1.png');
+    background-size: 600px;
+    background-position: right;
+    background-repeat: no-repeat;
+
+
+}
+
+.coming-soon-regular {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #677e49;
+    font-size: 40px;
+}
+
+#bg_strip {
+    background-image: url('../img/bg_strip.png');
+    background-size: 1500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 70px;
+
+}
+
+#bg_strip p {
+    color: rgb(253, 247, 239);
+}
+
+#homedos {
+    background-image: url('../img/bg\ strip_2.png');
+    background-size: 1500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 100px;
+}
+
+.seccion_strip {
+    padding-top: 50px;
+}
+
+.texto_presentacion {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: x-large;
+    padding-top: 220px;
+
+}
+
+#homedos h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a7f23;
+    font-size: 100px;
+    padding-top: 300px;
+}
+
+
+
+.coming-soon-regular_dos {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a7f23;
+    font-size: x-large;
+}
+
+.dinoegg {
+    height: 000px;
+    width: auto;
+}
+
+.cards {
+    background-color: #fdf9f3;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+}
+
+.footer {
+    background-color: rgb(253, 246, 237);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.icon {
+    color: #5a7f23;
+}
+
+.coming-soon-regular_tres {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #131f01;
+    font-size: large;
+}
+
+.coming-soon-regular_four {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a7f23;
+    font-size: large;
+}
+
+#projectsone {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #5a7f23;
+}
+
+#projectsone h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #fdf9f3;
+    font-size: 100px;
+}
+
+#projectsone p {
+    font-family: "Coming Soon", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #fdf9f3;
+
+}
+
+#projectsone a {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: #fdf9f3;
+    font-size: x-large;
+    
+}
+
+#branding h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color:#5a7f23;
+    font-size: 150px;
+}
+
+#branding{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color:#fdf9f3;
+}
+
+.panaderia{
+     font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    color:rgb(154, 88, 17);
+    font-size: 80px;
+    padding-bottom: 40px;
+
+}
+
+.juana{
+    font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    color:#253807;
+    font-size: 80px;
+    padding-bottom: 40px;
+padding-top: 40px;
+}
+
+#pawprint{
+    background-image: url('../img/paw.png');
+    background-size: 1500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 750px;
+     background-color:#fdf9f3;
+}
+
+#photography{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color:#5a7f23;
+}
+
+#photography h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color:#fdf9f3;
+    font-size: 150px;
+}
+
+.gallery{
+    height: 700px;
+    width: auto;
+}
+
+.boton{
+    background-color: #e2ffb3;
+    padding-left: 10px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    padding-right: 10px;
+    border-radius: 90px;
+}
+
+#animation{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color:#fdf9f3;
+}
+
+#animation h1 {
+    font-family: "Barriecito", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color:#5a7f23;
+    font-size: 150px;
+}
+
+.texto_videos{
+    font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #253807;
+
+}
+
+.texto_videosdos{
+   font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #253807;
+
+}
+
+.texto_videostres{
+    font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color:#fdf9f3;
+
+}
+
+.texto_videosdoscuatro{
+   font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color:#fdf9f3;
+
+}
+
+.botondos{
+    background-color:#253807;
+    padding-left: 10px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    padding-right: 10px;
+    border-radius: 90px;
+}
